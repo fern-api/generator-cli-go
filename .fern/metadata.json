@@ -6,6 +6,6 @@
     "union": "v1",
     "packageName": "generatorcli"
   },
-  "originGitCommit": "3ad6d83e282a7b778afa0692cdb9ea28d58d5566",
-  "sdkVersion": "v0.13.1"
+  "originGitCommit": "4fb6bc39cbc0ef46f9ef33b7b2eb25347ddae223",
+  "sdkVersion": "v0.13.2"
 }
